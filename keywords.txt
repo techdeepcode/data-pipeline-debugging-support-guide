@@ -1,0 +1,37 @@
+﻿PRIMARY KEYWORD
+data pipeline debugging support
+
+SECONDARY KEYWORDS
+data pipeline fix help
+Spark job debugging
+Airflow DAG fix
+dbt failure support
+Kafka lag debugging
+
+LONG-TAIL KEYWORDS
+real-time data pipeline debugging support
+PySpark job failure fix help
+Airflow DAG debugging support online
+dbt model failure fix
+Kafka consumer lag debugging help
+
+COUNTRY KEYWORDS
+data pipeline debug USA
+Spark fix Canada
+Airflow support UK
+dbt debugging Europe
+data pipeline help Australia
+
+TECHNOLOGY KEYWORDS
+PySpark debugging help
+Airflow task fix
+dbt run failing support
+Snowflake query fix
+Databricks job debugging
+
+LEAD-INTENT KEYWORDS
+urgent data pipeline help
+Spark job failing fix now
+dbt production failure
+Airflow down fix
+same day pipeline support
